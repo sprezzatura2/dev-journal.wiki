@@ -12,4 +12,4 @@
 
 
 ### References:
-https://www.jetbrains.com/help/idea/2016.2/installing-and-launching.html#d1877703e43
+* https://www.jetbrains.com/help/idea/2016.2/installing-and-launching.html#d1877703e43
