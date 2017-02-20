@@ -10,4 +10,4 @@
 
 **References:**
 
-http://askubuntu.com/questions/790671/oracle-java8-installer-no-installation-candidate
+* http://askubuntu.com/questions/790671/oracle-java8-installer-no-installation-candidate
