@@ -3,6 +3,6 @@
     sudo apt-get update
     sudo apt-get install sbt
 
-** References:**
+**References:**
 
 * http://www.scala-sbt.org/release/docs/Installing-sbt-on-Linux.html
