@@ -30,6 +30,32 @@ You need to disable secure boot in order to boot any other OS.
 * Enter your BIOS (F2 key on boot)
 * Go to Boot tab and change `Secure Boot` option to `Disabled`
 
+### Boot from the USB flash drive with Ubuntu
+
+* Insert the USB flash drive with the Ubuntu ISO.
+* Restart your computer and press `F12` to enter boot options.
+* Select the USB flash drive and boot from it.
+* Ubuntu OS will start. 
+* Double check the target drive/SSD where you will be installing Ubuntu. Use the `Search Your Computer` button/icon at the top left corner and type `Disks`. It will show you the available drives. Make sure you know the name of the empty drive where you want to install Ubuntu.
+
+### Install Ubuntu
+
+* Click the `Install Ubuntu` icon on the desktop.
+* Do not connect to the internet yet. Do not check the `Download Updates` option.
+* Select `Something Else` from the different installation options.
+* You should see some partitions like /dev/nvme0n1
+* Select the empty SSD from the list of drives.
+* DO NOT ACCIDENTALLY SELECT THE SSD WHERE YOU HAVE YOUR WINDOWS 10 INSTALLED. THIS CANNOT BE UNDONE.
+* Click `New Partition Table`
+* Select the free space partition which was freshly created and press `+`. Or just double click the `free space`.
+* We will allocate at least the amount of RAM (I have 16 GB) of space for a second partition to be used as a `swap`. It is required if you want to be able to suspend Ubuntu.
+* My SSD has 256060 MB available. I allocated 237568 on the first partition which leaves about 18000 MB for the `swap` partition. (Doesn't need to be exact)
+* Put your amount of MB for it (237568) in Size. Choose `Logical` as Type. Leave Location as `Beginning of this space`. Use as `Ext4`. Mount point as `/`.
+* On the left free space, repeat the process but make it of type swap.
+* You may need to change the Device for boot loader installation to /dev/nvme0n1. This will allow you to select an OS to boot from whenever you power on your computer using Ubuntu's boot loader rather than Windows'. You may need to reorder drives in the boot options. I didn't have to do this step since mine was already configured correctly.
+* Now you can click `Install Now`.
+* Congratulations. You have successfully installed Ubuntu 16.04.
+
 **References and Credits:**
 
 https://www.reddit.com/r/Alienware/comments/5h81q6/dual_boot_windows_10_and_ubuntu_1404_with_cuda_on/
