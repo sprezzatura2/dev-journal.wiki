@@ -5,5 +5,6 @@
 * [Ubuntu Initial Setup](https://github.com/stormhart/dev-journal/wiki/Ubuntu-Initial-Setup)
 * [Installing Git (See Fixing runit)](https://github.com/stormhart/dev-journal/wiki/Ubuntu-Initial-Setup)
 * [Installing Java 8 (JDK)](https://github.com/stormhart/dev-journal/wiki/Java-8-Installation)
-* [Using Intellij in Ubuntu](https://github.com/stormhart/dev-journal/wiki/Using-Intellij-in-Ubuntu)
-* [Installing SBT](https://github.com/stormhart/dev-journal/wiki/Installing-SBT)
+* [Intellij Installation](https://github.com/stormhart/dev-journal/wiki/Intellij-Installation)
+* [SBT Installation](https://github.com/stormhart/dev-journal/wiki/SBT-Installation)
+* [MySQL Installation](https://github.com/stormhart/dev-journal/wiki/MySQL-Installation)
