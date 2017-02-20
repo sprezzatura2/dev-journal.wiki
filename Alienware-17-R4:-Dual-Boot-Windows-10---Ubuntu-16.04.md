@@ -51,10 +51,15 @@ You need to disable secure boot in order to boot any other OS.
 * We will allocate at least the amount of RAM (I have 16 GB) of space for a second partition to be used as a `swap`. It is required if you want to be able to suspend Ubuntu.
 * My SSD has 256060 MB available. I allocated 237568 on the first partition which leaves about 18000 MB for the `swap` partition. (Doesn't need to be exact)
 * Put your amount of MB for it (237568) in Size. Choose `Logical` as Type. Leave Location as `Beginning of this space`. Use as `Ext4`. Mount point as `/`.
-* On the left free space, repeat the process but make it of type swap.
-* You may need to change the Device for boot loader installation to /dev/nvme0n1. This will allow you to select an OS to boot from whenever you power on your computer using Ubuntu's boot loader rather than Windows'. You may need to reorder drives in the boot options. I didn't have to do this step since mine was already configured correctly.
+* On the left free space, repeat the process but make it of type `swap`.
+* You may need to change the Device for boot loader installation to `/dev/nvme0n1`. This will allow you to select an OS to boot from whenever you power on your computer using Ubuntu's boot loader rather than Windows'. You may need to reorder drives in the boot options. I didn't have to do this step since mine was already configured correctly.
 * Now you can click `Install Now`.
 * Congratulations. You have successfully installed Ubuntu 16.04.
+
+### Notes
+
+* Unlike 14.04, Ubuntu 16.04 already have gparted 0.25 which will allow Ubuntu to detect NVME SSDs.
+* Ubuntu 16.04 also has the drivers for WIFI and Ethernet so you're ready to go after installation. No need to install anything else to get the basics running. I did need to fix something about `apt-get`. I will compile all fixes/updates I've done here: https://github.com/stormhart/dev-journal/wiki/Ubuntu-Initial-Setup
 
 **References and Credits:**
 
