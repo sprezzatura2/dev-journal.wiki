@@ -21,7 +21,7 @@
 
 * This will allow you to use longer keys. Otherwise, this error will occur if keys are too long:
     
-    key was too long; max key length is 767 bytes
+    `key was too long; max key length is 767 bytes`
 
 **References:**
 
