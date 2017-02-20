@@ -1,12 +1,15 @@
+### Set Boot Mode to AHCI
+
+Default boot mode is RAID. Directly setting boot mode to AHCI in the BIOS will result in Windows 10 boot failure. Follow the steps below to boot in AHCI successfully.
+
 1. Run Command Prompt as Admin.
-2. Invoke a Safe Mode boot with the command: bcdedit /set {current} safeboot minimal.
+2. Invoke a Safe Mode boot with the command: `bcdedit /set {current} safeboot minimal`.
 3. Restart the PC and enter your BIOS during bootup (F2 key).
-4. In tab Advanced change option SATA Operation from RAID on to AHCI mode then go to Exit tab and use Save Changes and Reset.
+4. In tab Advanced change option `SATA Operation` from `RAID` on to `AHCI` mode then go to Exit tab and use Save Changes and Reset.
 5. Windows 10 will launch in Safe Mode.
 6. Right click the Window icon and select to run the Command Prompt in Admin mode from among the various options.
-7. Cancel Safe Mode booting with the command: bcdedit /deletevalue {current} safeboot.
-8. Restart your PC once more and this time it will boot up normally but with AHCI mode activated.
-9. Enjoy your awesomeness.
+7. Cancel Safe Mode booting with the command: `bcdedit /deletevalue {current} safeboot`.
+8. Restart your PC once more and this time it will boot up normally but with `AHCI` mode activated.
 
 
 **References and Credits:**
