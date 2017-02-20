@@ -18,3 +18,4 @@
 **References:**
 
 * https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-16-04
+* https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql
