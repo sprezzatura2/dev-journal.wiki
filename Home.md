@@ -9,3 +9,4 @@
 * [SBT Installation](https://github.com/stormhart/dev-journal/wiki/SBT-Installation)
 * [MySQL Installation](https://github.com/stormhart/dev-journal/wiki/MySQL-Installation)
 * [MariaDB Installation](https://github.com/stormhart/dev-journal/wiki/MariaDB-Installation)
+* [SOAP UI Installation](https://github.com/stormhart/dev-journal/wiki/SOAP-UI-Installation)
