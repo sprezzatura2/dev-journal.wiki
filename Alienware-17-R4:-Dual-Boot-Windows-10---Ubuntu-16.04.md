@@ -43,9 +43,9 @@ You need to disable secure boot in order to boot any other OS.
 * Click the `Install Ubuntu` icon on the desktop.
 * Do not connect to the internet yet. Do not check the `Download Updates` option.
 * Select `Something Else` from the different installation options.
-* You should see some partitions like /dev/nvme0n1
+* You should see some partitions like `/dev/nvme0n1`
 * Select the empty SSD from the list of drives.
-* DO NOT ACCIDENTALLY SELECT THE SSD WHERE YOU HAVE YOUR WINDOWS 10 INSTALLED. THIS CANNOT BE UNDONE.
+* **DO NOT ACCIDENTALLY SELECT THE SSD WHERE YOU HAVE YOUR WINDOWS 10 INSTALLED. THIS CANNOT BE UNDONE.**
 * Click `New Partition Table`
 * Select the free space partition which was freshly created and press `+`. Or just double click the `free space`.
 * We will allocate at least the amount of RAM (I have 16 GB) of space for a second partition to be used as a `swap`. It is required if you want to be able to suspend Ubuntu.
@@ -58,5 +58,5 @@ You need to disable secure boot in order to boot any other OS.
 
 **References and Credits:**
 
-https://www.reddit.com/r/Alienware/comments/5h81q6/dual_boot_windows_10_and_ubuntu_1404_with_cuda_on/
-https://github.com/awesomebytes/alienware15r3_ubuntu14
+* https://www.reddit.com/r/Alienware/comments/5h81q6/dual_boot_windows_10_and_ubuntu_1404_with_cuda_on/
+* https://github.com/awesomebytes/alienware15r3_ubuntu14
