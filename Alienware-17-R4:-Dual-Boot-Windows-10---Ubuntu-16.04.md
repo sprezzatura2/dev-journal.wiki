@@ -9,7 +9,7 @@
 9. Enjoy your awesomeness.
 
 
-**References:**
+**References and Credits:**
 
 https://www.reddit.com/r/Alienware/comments/5h81q6/dual_boot_windows_10_and_ubuntu_1404_with_cuda_on/
 https://github.com/awesomebytes/alienware15r3_ubuntu14
