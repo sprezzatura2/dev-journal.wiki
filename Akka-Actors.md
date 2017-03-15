@@ -26,4 +26,5 @@
 
 * Import the case class explicitly:
 
+
     import com.test.package.Foo.Bar
